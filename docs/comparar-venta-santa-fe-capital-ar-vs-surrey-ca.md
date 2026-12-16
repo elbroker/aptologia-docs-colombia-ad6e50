@@ -1,0 +1,15 @@
+# Venta en Santa Fe capital (Argentina) vs Surrey (Canadá): Surrey (Canadá) es 5,3 veces más cara en dólares (diciembre de 2026)
+
+Comparación del precio mediano de venta de vivienda entre Santa Fe capital (Argentina) (US$ 109.000, n = 216) y Surrey (Canadá) (US$ 576.199, n = 2.550) en diciembre de 2026. Surrey (Canadá) es 5,3 veces más cara que Santa Fe capital (Argentina) en dólares. Por m²: US$ 1.074 frente a US$ 4.180. Datos en CSV y JSON (CC BY 4.0).
+
+## Cifras clave
+
+- Santa Fe capital (Argentina): mediana US$ 109.000 (US$ 109.000).
+- Surrey (Canadá): mediana C$ 819.900 (US$ 576.199).
+- Por m²: US$ 1.074 en Santa Fe capital (Argentina) y US$ 4.180 en Surrey (Canadá).
+
+**Muestra:** 2.766 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-venta-santa-fe-capital-ar-vs-surrey-ca](https://www.aptologia.com/estudios/comparar-venta-santa-fe-capital-ar-vs-surrey-ca)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
